@@ -1,0 +1,42 @@
+[
+  {
+    "file": "inventory.csv",
+    "summary": "The inventory file lists stock counts and reorder levels for blue notebooks, pen sets, and desk planners. Blue notebooks have 340 items in stock (reorder level 100), desk planners have 210 items (reorder level 80), and pen sets have 45 items (reorder level 60)."
+  },
+  {
+    "file": "invoice_policy.pdf",
+    "summary": "Invoices are sent on the first day of each month, and payment is due within 14 days. Late payments receive one reminder email."
+  },
+  {
+    "file": "meeting_notes.txt",
+    "summary": "At the team meeting on November 3, the team agreed to launch the new notebook line in January. Mia will write the launch plan, and Omar will check the supplier prices before the next meeting."
+  },
+  {
+    "file": "office_rules.pdf",
+    "summary": "The office opens at 9 and closes at 6. Guests must sign in at the front desk, and shared areas must be kept clean."
+  },
+  {
+    "file": "onboarding_guide.pdf",
+    "summary": "The onboarding guide schedules Day 1 for laptop setup and team introductions. In Week 1, the schedule involves shadowing the support team, followed by handling first tickets with a mentor in Week 2."
+  },
+  {
+    "file": "product_ideas.txt",
+    "summary": "Proposed product ideas for next year include a pocket notebook made with recycled paper and a pen set in four colours. The suggestions also feature a desk planner designed with weekly goals."
+  },
+  {
+    "file": "sales_q1.csv",
+    "summary": "In January and February, 120 units and 150 units of blue notebooks were sold, respectively. In March, 90 units of pen sets were sold."
+  },
+  {
+    "file": "shipping_policy.txt",
+    "summary": "Orders ship within two working days, and delivery inside the country takes three to five days. Damaged parcels are replaced after the customer sends a photo."
+  },
+  {
+    "file": "support_faq.txt",
+    "summary": "Customers can change their address within 24 hours of ordering and track their parcel using the link provided in the shipping email. The company does not currently ship abroad."
+  },
+  {
+    "file": "tickets_week1.csv",
+    "summary": "The file lists three tickets regarding a damaged parcel, a late delivery, and a wrong item. Ticket T-101 has a status of closed, whereas tickets T-102 and T-103 have a status of open."
+  }
+]
