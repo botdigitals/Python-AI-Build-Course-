@@ -1,0 +1,27 @@
+name: Heartbeat
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install gspread
+        run: pip install gspread
+
+      - name: Add one row to the Sheet
+        run: python heartbeat.py
+        env:
+          SA_JSON: ${{ secrets.SA_JSON }}
+          SHEET_ID: ${{ secrets.SHEET_ID }}
