@@ -1,0 +1,237 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNiVF+a6Ix8q8ubYtbpwtVS",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/botdigitals/Python-AI-Build-Course-/blob/main/Lesson_4.ipynb%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "j-hoJX1ZpSfS",
+        "outputId": "9b819035-10a8-456c-ad6a-f484bb93e66d"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "First: apple\n",
+            "Last: cherry\n",
+            "Now we have 4 fruits\n",
+            "Middle two: ['banana', 'cherry']\n",
+            "I like apple\n",
+            "I like banana\n",
+            "I like cherry\n",
+            "I like mango\n"
+          ]
+        }
+      ],
+      "source": [
+        "fruits = [\"apple\", \"banana\", \"cherry\"]\n",
+        "print(\"First:\", fruits[0])\n",
+        "print(\"Last:\", fruits[-1])\n",
+        "\n",
+        "fruits.append(\"mango\")\n",
+        "print(\"Now we have\", len(fruits), \"fruits\")\n",
+        "print(\"Middle two:\", fruits[1:3])\n",
+        "\n",
+        "for fruit in fruits:\n",
+        "    print(\"I like\", fruit)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "ages = {\"Sara\": 21, \"Ali\": 25}\n",
+        "print(\"Sara is\", ages[\"Sara\"])\n",
+        "\n",
+        "ages[\"Zoya\"] = 19\n",
+        "print(\"People:\", len(ages))\n",
+        "\n",
+        "for person, age in ages.items():\n",
+        "    print(person, \"is\", age)\n",
+        "\n",
+        "print(\"Is Ali here?\", \"Ali\" in ages)\n",
+        "print(\"Is Omar here?\", \"Omar\" in ages)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Yo4S6_yRpoIy",
+        "outputId": "b7f6371b-f58c-4e02-ed26-6ae09c142c48"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Sara is 21\n",
+            "People: 3\n",
+            "Sara is 21\n",
+            "Ali is 25\n",
+            "Zoya is 19\n",
+            "Is Ali here? True\n",
+            "Is Omar here? False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "scores = [35, 62, 48, 91, 77]\n",
+        "\n",
+        "for score in scores:\n",
+        "    if score >= 75:\n",
+        "        print(score, \"-> great\")\n",
+        "    elif score >= 50:\n",
+        "        print(score, \"-> pass\")\n",
+        "    else:\n",
+        "        print(score, \"-> try again\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DJPcBc_Bp4G7",
+        "outputId": "d39b7669-d0ec-416c-f201-b1a48177641c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "35 -> try again\n",
+            "62 -> pass\n",
+            "48 -> try again\n",
+            "91 -> great\n",
+            "77 -> great\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def count_words(text):\n",
+        "    counts = {}\n",
+        "    for word in text.split():\n",
+        "        counts[word] = counts.get(word, 0) + 1\n",
+        "    return counts\n",
+        "\n",
+        "def top_word(counts):\n",
+        "    best = None\n",
+        "    for word in counts:\n",
+        "        if best is None or counts[word] > counts[best]:\n",
+        "            best = word\n",
+        "    return best\n",
+        "\n",
+        "text = \"the cat sat on the mat the cat ate the fish\"\n",
+        "counts = count_words(text)\n",
+        "print(\"Counts:\", counts)\n",
+        "print(\"Most common word:\", top_word(counts))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1uGu5SlYALs5",
+        "outputId": "b361158d-29a5-41fa-fdff-db27b34ef23d"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Counts: {'the': 4, 'cat': 2, 'sat': 1, 'on': 1, 'mat': 1, 'ate': 1, 'fish': 1}\n",
+            "Most common word: the\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "story = \"The quick brown fox jumps over the lazy dog. A good story needs a good ending, and the dog slept all day.\"\n",
+        "\n",
+        "with open(\"book.txt\", \"w\") as f:\n",
+        "    f.write(story)\n",
+        "\n",
+        "with open(\"book.txt\") as f:\n",
+        "    content = f.read()\n",
+        "print(\"Characters in file:\", len(content))\n",
+        "\n",
+        "try:\n",
+        "    with open(\"missing.txt\") as f:\n",
+        "        print(f.read())\n",
+        "except FileNotFoundError:\n",
+        "    print(\"missing.txt does not exist yet\")\n",
+        "\n",
+        "def letter_counts(text):\n",
+        "    counts = {}\n",
+        "    for ch in text.lower():\n",
+        "        if ch.isalpha():\n",
+        "            counts[ch] = counts.get(ch, 0) + 1\n",
+        "    return counts\n",
+        "\n",
+        "counts = letter_counts(content)\n",
+        "top5 = sorted(counts, key=counts.get, reverse=True)[:5]\n",
+        "for letter in top5:\n",
+        "    print(letter, counts[letter])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "b8NsVU3XAgBl",
+        "outputId": "c5d66e6c-cf0b-4242-c2c4-b655a7b05cac"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Characters in file: 105\n",
+            "missing.txt does not exist yet\n",
+            "o 10\n",
+            "e 8\n",
+            "d 8\n",
+            "a 6\n",
+            "t 5\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
