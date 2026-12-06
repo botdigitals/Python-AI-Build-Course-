@@ -1,4 +1,4 @@
-Build Your Own AI and Automations Using Python: Course Code
+# Build Your Own AI and Automations Using Python: Course Code
 
 All the notebooks and files for the free course Build Your Own AI and Automations Using Python on botdigitals.com. In Part A you build a small GPT-style language model from scratch. In Part B you use the Gemini API and normal Python tools to automate real tasks, and the course ends with a daily digest bot that runs by itself.
 
